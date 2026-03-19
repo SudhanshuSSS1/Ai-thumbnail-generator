@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  body {
+    @apply transition-colors duration-300 bg-white text-gray-800 dark:bg-gray-900 dark:text-white min-h-screen;
+  }
+}
